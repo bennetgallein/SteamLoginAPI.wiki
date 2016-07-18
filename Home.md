@@ -31,13 +31,13 @@ Edit you domainname, your logoutpage and your loginpage and your done.
 ## 3) Things you can get. This is a list of all things you can get out of my SteamAPI.  
   
 `$steamprofile['steamid']` The Users SteamID.  
-`$steamprofile['communityvisibilitystate']` The Users Profile Visibility State.
+`$steamprofile['communityvisibilitystate']` The Users Profile Visibility State.  
 `$steamprofile['profilestate']` The Users Profile State.  
-`$steamprofile['personaname']` The Users Steamname.
+`$steamprofile['personaname']` The Users Steamname.  
 `$steamprofile['lastlogoff']` When the users last log off.  
 `$steamprofile['profileurl']` The Users Profile URL.  
 `$steamprofile['avatar']` The Users Avatar.  
-`$steamprofile['avatarmedium']` The Users Avatar in Medium.  
+`$steamprofile['avatarmedium']` The Users Avatar in Medium.   
 `$steamprofile['avatarfull']` The Users Avatar in Full Resolution.  
 `$steamprofile['personastate']` The Users State.  
 `$steamprofile['realname']` The Users real name.  
